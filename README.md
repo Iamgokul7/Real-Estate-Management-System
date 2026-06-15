@@ -76,9 +76,9 @@ http://localhost/Real-Estate-Management-System
 ```
 ## Documentation
 
-- Project Report
-- Project Presentation
-- Survey Paper
+- [Project Report](REPORT%20ON%20REAL%20ESTATE%20MANAGEMENT%20SYSTEM.pdf)
+- [Project Presentation](REAL%20ESTATE%20MANAGEMENT%20SYSTEM.pptx)
+- [Survey Paper](SURVEY%20REPORT%20ON%20REAL%20ESTATE%20MANAGEMENT%20SYSTEM.pdf)
 
 
 ## Author
