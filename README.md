@@ -72,7 +72,14 @@ git clone https://github.com/Iamgokul7/Real-Estate-Management-System.git
 
 ```
 http://localhost/Real-Estate-Management-System
+
 ```
+## Documentation
+
+- Project Report
+- Project Presentation
+- Survey Paper
+
 
 ## Author
 
